@@ -1,0 +1,3 @@
+Today's Learing Update
+Create the Git repo for the Batch 
+and Staged the changes on it 
